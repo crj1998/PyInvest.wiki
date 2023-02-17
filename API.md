@@ -293,7 +293,7 @@ f352:均价
 ***
 ## Fund list
 ### 简要描述：
-- 获取基金列表
+用于获取ETF基金列表。接口来源：http://quote.eastmoney.com/center/gridlist.html#fund_etf
 
 ### 请求URL:
 - /applet/memberInfo/common/sendCode
